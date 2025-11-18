@@ -1,0 +1,1 @@
+export { default } from './PowerStation3D';
